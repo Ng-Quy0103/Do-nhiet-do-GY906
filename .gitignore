@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+packages/
+bin/
+obj/
+TestResults/
+*.pdb
+*.exe
+*.dll
+
+# Arduino
+*.elf
+*.hex
+*.bin
+*.out
